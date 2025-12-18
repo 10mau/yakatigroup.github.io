@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yakati Group - Transport Intermodal & Services Professionnels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Styles pour les pages cachées */
+    .page-content {
+      display: none;
+    }
+    .page-content.active {
+      display: block;
+    }
+
+    /* Styles pour les pages légales */
+    .legal-page {
+      padding-top: 140px;
+      min-height: 100vh;
+    }
+    .legal-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 30px;
+    }
+    .legal-title {
+      font-size: 48px;
+      font-weight: 800;
+      color: #3d2817;
+      margin-bottom: 32px;
+    }
+    .legal-content h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: #3d2817;
+      margin: 30px 0 15px;
+    }
+    .legal-content p {
+      font-size: 16px;
+      color: #6b4423;
+      line-height: 1.85;
+      margin: 10px 0 20px;
+    }
+    .legal-content ul {
+      margin: 10px 0 20px 30px;
+      list-style: disc;
+    }
+    .legal-content li {
+      color: #6b4423;
+      line-height: 1.85;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="logo">
+      <img src="assets/logo.png" class="logo-img" alt="Yakati Group - Logo" loading="lazy">
+      <div class="logo-text">YAKATI<br>GROUP</div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-contact">Prenons contact</a>
+    </div>
+  </nav>
+
+  <!-- PAGE ACCUEIL -->
+  <div id="page-home" class="page-content active">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Yäkati Group</h1>
+      <p>Offrir des services et produits durables, culturels et innovants à travers 4 pôles : logistique, bien-être, événementiel et beauté, tout en valorisant les savoir-faire africains.</p>
+      <div class="hero-buttons">
+        <a href="services.html" class="btn-primary">Découvrir nos services →</a>
+        <a href="apropos.html" class="btn-secondary">En savoir plus</a>
+      </div>
+      <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+      <h2 class="section-title">Nos services</h2>
+      <p class="section-subtitle">4 pôles d'excellence pour répondre à tous vos besoins</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/logistics.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Yakati Logistics</h3>
+            <p>Solutions logistiques durables et connectées à l'Afrique pour vos besoins de transit et import-export.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/healthy.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Yakati Healthy</h3>
+            <p>Produits naturels (tisanes, thés, épices) qui allient santé, authenticité et durabilité.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/event.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Yakati Event</h3>
+            <p>Organisation d'événements élégants : mariages, événements culturels, d'entreprise ou privés.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/beauty.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Yakati Beauty</h3>
+            <p>Soins et cosmétiques naturels qui révèlent votre éclat en respectant votre peau.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/coaching.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Coaching & Consulting</h3>
+            <p>Accompagnement stratégique et coaching business pour développer votre activité.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-image" style="background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),url('assets/services/foundation.jpg');">
+          </div>
+          <div class="service-content">
+            <h3>Fondation Yakati</h3>
+            <p>Engagement social et solidaire pour valoriser les savoir-faire africains.</p>
+          </div>
+        </div>
+      </div>
+      <a href="services.html" class="btn-services">Découvrir tous nos services →</a>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <h2>Prêt à optimiser vos opérations ?</h2>
+      <p>Contactez-nous dès aujourd'hui pour discuter de vos besoins et découvrir comment nous pouvons vous accompagner dans la réussite de vos projets.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn-cta">Nous contacter</a>
+        <a href="contact.html" class="btn-cta">Nous appeler</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE MENTIONS LÉGALES -->
+  <div id="page-mentions" class="page-content">
+    <div class="legal-page">
+      <div class="legal-wrap">
+        <h1 class="legal-title">Mentions légales</h1>
+        <div class="legal-content">
+          <h2>Éditeur du site</h2>
+          <p>
+            <strong>Yakati Group</strong><br>
+            Liège, Belgique<br>
+            Email : <a href="mailto:info@yakati.be" style="color: #c67d3d;">info@yakati.be</a><br>
+            Téléphone : <a href="tel:+32497321201" style="color: #c67d3d;">+32 (0)497 32 12 01</a>
+          </p>
+
+          <h2>Directeur de la publication</h2>
+          <p>Le directeur de la publication du site est la fondatrice de Yakati Group.</p>
+
+          <h2>Hébergement</h2>
+          <p>
+            Ce site est hébergé par <strong>Github</strong><br>
+            Pour plus d'informations, consultez : <a href="https://github.com/10mau/yakatigroup.github.io" target="_blank" rel="noopener" style="color: #c67d3d;">Github</a>
+          </p>
+
+          <h2>Propriété intellectuelle</h2>
+          <p>L'ensemble de ce site relève de la législation belge et internationale sur le droit d'auteur et la propriété intellectuelle. Tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques.</p>
+
+          <h2>Crédits</h2>
+          <p>Ce site a été conçu et développé par l'équipe Yakati Group.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE POLITIQUE DE CONFIDENTIALITÉ -->
+  <div id="page-confidentialite" class="page-content">
+    <div class="legal-page">
+      <div class="legal-wrap">
+        <h1 class="legal-title">Politique de confidentialité</h1>
+        <div class="legal-content">
+          <h2>Collecte des données</h2>
+          <p>Yakati Group collecte uniquement les données personnelles que vous nous communiquez volontairement via les formulaires de contact présents sur notre site. Ces informations incluent généralement : votre nom, prénom, adresse email, numéro de téléphone et le contenu de votre message.</p>
+
+          <h2>Utilisation des données</h2>
+          <p>Les données collectées sont utilisées exclusivement pour :</p>
+          <ul>
+            <li>Répondre à vos demandes de contact</li>
+            <li>Vous fournir des informations sur nos services</li>
+            <li>Améliorer la qualité de nos prestations</li>
+          </ul>
+
+          <h2>Protection des données</h2>
+          <p>Nous mettons en œuvre toutes les mesures techniques et organisationnelles appropriées pour protéger vos données personnelles contre la destruction accidentelle ou illicite, la perte accidentelle, l'altération, la diffusion ou l'accès non autorisé.</p>
+
+          <h2>Vos droits</h2>
+          <p>Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation du traitement, d'opposition et de portabilité de vos données personnelles. Pour exercer ces droits, contactez-nous à : <a href="mailto:info@yakati.be" style="color: #c67d3d;">info@yakati.be</a></p>
+
+          <h2>Cookies</h2>
+          <p>Notre site utilise des cookies techniques nécessaires à son bon fonctionnement. Aucun cookie de suivi ou publicitaire n'est utilisé sans votre consentement préalable.</p>
+
+          <h2>Conservation des données</h2>
+          <p>Vos données personnelles sont conservées pendant la durée nécessaire aux finalités pour lesquelles elles ont été collectées, et dans le respect des obligations légales.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE CGV -->
+  <div id="page-cgv" class="page-content">
+    <div class="legal-page">
+      <div class="legal-wrap">
+        <h1 class="legal-title">Conditions Générales de Vente</h1>
+        <div class="legal-content">
+          <h2>Article 1 - Objet</h2>
+          <p>Les présentes Conditions Générales de Vente (CGV) régissent les relations contractuelles entre Yakati Group et ses clients dans le cadre de la vente de ses services et produits.</p>
+
+          <h2>Article 2 - Prix</h2>
+          <p>Les prix de nos services et produits sont indiqués en euros (€), hors taxes et hors frais de livraison. Yakati Group se réserve le droit de modifier ses prix à tout moment, tout en garantissant au client l'application du tarif en vigueur au moment de sa commande.</p>
+
+          <h2>Article 3 - Commandes</h2>
+          <p>Toute commande implique l'acceptation sans réserve des présentes CGV. Le client reconnaît avoir pris connaissance de l'ensemble des présentes CGV et les avoir acceptées avant de passer commande.</p>
+
+          <h2>Article 4 - Livraison</h2>
+          <p>Les délais de livraison sont indiqués à titre indicatif lors de la commande. Yakati Group s'engage à faire ses meilleurs efforts pour respecter ces délais, mais ne saurait être tenue responsable des retards dus à des circonstances indépendantes de sa volonté.</p>
+
+          <h2>Article 5 - Paiement</h2>
+          <p>Le paiement est exigible immédiatement à la commande. Yakati Group accepte les modes de paiement suivants : virement bancaire, carte bancaire, et tout autre moyen de paiement convenu entre les parties.</p>
+
+          <h2>Article 6 - Droit de rétractation</h2>
+          <p>Conformément à la législation en vigueur, le client dispose d'un délai de 14 jours à compter de la réception de sa commande pour exercer son droit de rétractation, sans avoir à justifier de motifs ni à payer de pénalités.</p>
+
+          <h2>Article 7 - Garanties</h2>
+          <p>Tous nos produits et services bénéficient de la garantie légale de conformité et de la garantie contre les vices cachés, conformément à la législation en vigueur.</p>
+
+          <h2>Article 8 - Litiges</h2>
+          <p>Les présentes CGV sont soumises au droit belge. En cas de litige, et après échec de toute tentative de recherche d'une solution amiable, les tribunaux de Liège seront seuls compétents.</p>
+
+          <h2>Article 9 - Contact</h2>
+          <p>
+            Pour toute question relative aux présentes CGV, vous pouvez nous contacter :<br>
+            Email : <a href="mailto:info@yakati.be" style="color: #c67d3d;">info@yakati.be</a><br>
+            Téléphone : <a href="tel:+32497321201" style="color: #c67d3d;">+32 (0)497 32 12 01</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="main-footer"></footer>
+
+  <script src="js/components.js"></script>
+  <script src="js/jsi18n.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Fonction pour afficher une page spécifique
+    function showPage(pageName) {
+      // Cacher toutes les pages
+      const pages = document.querySelectorAll('.page-content');
+      pages.forEach(page => page.classList.remove('active'));
+
+      // Afficher la page demandée
+      const targetPage = document.getElementById('page-' + pageName);
+      if (targetPage) {
+        targetPage.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // Détection du paramètre URL au chargement de la page
+    document.addEventListener('DOMContentLoaded', function() {
+      // Récupérer le paramètre 'page' de l'URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const page = urlParams.get('page');
+
+      // Si un paramètre 'page' existe, afficher cette page
+      if (page) {
+        showPage(page);
+      }
+
+      // Gestion du scroll indicator
+      const scrollIndicator = document.querySelector('.scroll-indicator');
+      if (scrollIndicator) {
+        scrollIndicator.addEventListener('click', function() {
+          window.scrollTo({ top: window.innerHeight, behavior: 'smooth' });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
